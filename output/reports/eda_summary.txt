@@ -1,0 +1,60 @@
+RINGKASAN EDA DATASET
+=====================
+
+Ukuran Dataset
+--------------
+Jumlah data  : 3630
+Jumlah kolom : 37
+
+Distribusi Target
+-----------------
+status_mahasiswa
+Lulus     2209
+Keluar    1421
+Name: count, dtype: int64
+
+Missing Value
+-------------
+Tidak ada missing value.
+
+Statistik Deskriptif
+--------------------
+                                                 count  ...          max
+Marital Status                                  3630.0  ...     6.000000
+Application mode                                3630.0  ...    57.000000
+Application order                               3630.0  ...     6.000000
+Course                                          3630.0  ...  9991.000000
+Daytime/evening attendance                      3630.0  ...     1.000000
+Previous qualification                          3630.0  ...    43.000000
+Previous qualification (grade)                  3630.0  ...   190.000000
+Nacionality                                     3630.0  ...   109.000000
+Mother's qualification                          3630.0  ...    44.000000
+Father's qualification                          3630.0  ...    44.000000
+Mother's occupation                             3630.0  ...   194.000000
+Father's occupation                             3630.0  ...   195.000000
+Admission grade                                 3630.0  ...   190.000000
+Displaced                                       3630.0  ...     1.000000
+Educational special needs                       3630.0  ...     1.000000
+Debtor                                          3630.0  ...     1.000000
+Tuition fees up to date                         3630.0  ...     1.000000
+Gender                                          3630.0  ...     1.000000
+Scholarship holder                              3630.0  ...     1.000000
+Age at enrollment                               3630.0  ...    70.000000
+International                                   3630.0  ...     1.000000
+Curricular units 1st sem (credited)             3630.0  ...    20.000000
+Curricular units 1st sem (enrolled)             3630.0  ...    26.000000
+Curricular units 1st sem (evaluations)          3630.0  ...    45.000000
+Curricular units 1st sem (approved)             3630.0  ...    26.000000
+Curricular units 1st sem (grade)                3630.0  ...    18.875000
+Curricular units 1st sem (without evaluations)  3630.0  ...    12.000000
+Curricular units 2nd sem (credited)             3630.0  ...    19.000000
+Curricular units 2nd sem (enrolled)             3630.0  ...    23.000000
+Curricular units 2nd sem (evaluations)          3630.0  ...    33.000000
+Curricular units 2nd sem (approved)             3630.0  ...    20.000000
+Curricular units 2nd sem (grade)                3630.0  ...    18.571429
+Curricular units 2nd sem (without evaluations)  3630.0  ...    12.000000
+Unemployment rate                               3630.0  ...    16.200000
+Inflation rate                                  3630.0  ...     3.700000
+GDP                                             3630.0  ...     3.510000
+
+[36 rows x 8 columns]

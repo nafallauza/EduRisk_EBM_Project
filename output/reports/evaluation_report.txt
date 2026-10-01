@@ -1,0 +1,48 @@
+HASIL EVALUASI KESELURUHAN
+========================
+Target: Lulus vs Keluar
+
+--- EBM ---
+Accuracy: 0.9091
+              precision    recall  f1-score   support
+
+      Keluar       0.94      0.82      0.88       284
+       Lulus       0.89      0.96      0.93       442
+
+    accuracy                           0.91       726
+   macro avg       0.92      0.89      0.90       726
+weighted avg       0.91      0.91      0.91       726
+
+--- Logistic Regression ---
+Accuracy: 0.8939
+              precision    recall  f1-score   support
+
+      Keluar       0.89      0.83      0.86       284
+       Lulus       0.89      0.94      0.91       442
+
+    accuracy                           0.89       726
+   macro avg       0.89      0.88      0.89       726
+weighted avg       0.89      0.89      0.89       726
+
+--- Decision Tree ---
+Accuracy: 0.8581
+              precision    recall  f1-score   support
+
+      Keluar       0.83      0.81      0.82       284
+       Lulus       0.88      0.89      0.88       442
+
+    accuracy                           0.86       726
+   macro avg       0.85      0.85      0.85       726
+weighted avg       0.86      0.86      0.86       726
+
+--- Random Forest ---
+Accuracy: 0.9146
+              precision    recall  f1-score   support
+
+      Keluar       0.95      0.82      0.88       284
+       Lulus       0.90      0.97      0.93       442
+
+    accuracy                           0.91       726
+   macro avg       0.92      0.90      0.91       726
+weighted avg       0.92      0.91      0.91       726
+
