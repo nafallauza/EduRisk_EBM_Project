@@ -12,6 +12,7 @@ import os
 import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
+from html import unescape
 
 import joblib
 import pandas as pd
@@ -107,7 +108,7 @@ def analyze_individually(rows):
             find(app.selectbox, label).set_value(options[int(row[column])])
         find(app.selectbox, "Program studi").set_value(int(row["course"]))
         find(app.button, "Analisis mahasiswa").click().run()
-        page = " ".join(element.value for element in app.get("html"))
+        page = unescape(" ".join(element.value for element in app.get("html")))
         found = re.search(
             r'class="besar">(Lulus|Keluar) '
             r'<span>\((.+?)\)</span>.*?class="besar">(.+?)%</p>',
@@ -137,9 +138,9 @@ def analyze_batch():
 
 def same_probability(shown, batch):
     # Mode individual menampilkan satu desimal, mode batch dua desimal
-    if shown.startswith("&gt;"):
+    if shown.startswith(">"):
         return batch >= 99.9
-    if shown.startswith("&lt;"):
+    if shown.startswith("<"):
         return batch <= 0.1
     return abs(float(shown.replace(",", ".")) - batch) <= 0.06
 
