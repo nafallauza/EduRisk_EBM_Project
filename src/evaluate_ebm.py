@@ -51,7 +51,7 @@ def main():
     ebm_model = joblib.load(MODEL_PATH)
     label_encoder = joblib.load(ENCODER_PATH)
     feature_columns = joblib.load(FEATURE_PATH)
-    
+
     # Load baselines if exist
     baselines = {}
     if os.path.exists(BASELINE_PATH):
@@ -74,14 +74,14 @@ def main():
     print("========================")
     y_pred_ebm = ebm_model.predict(X_test)
     accuracy_ebm = accuracy_score(y_test, y_pred_ebm)
-    
+
     report_ebm = classification_report(
         y_test,
         y_pred_ebm,
         target_names=label_encoder.classes_,
         zero_division=0
     )
-    
+
     print(f"Accuracy: {accuracy_ebm:.4f}\n")
     print(report_ebm)
 
@@ -89,17 +89,22 @@ def main():
         file.write("HASIL EVALUASI KESELURUHAN\n")
         file.write("========================\n")
         file.write("Target: Lulus vs Keluar\n\n")
-        
+
         file.write("--- EBM ---\n")
         file.write(f"Accuracy: {accuracy_ebm:.4f}\n")
         file.write(report_ebm)
         file.write("\n")
-        
+
         for name, model in baselines.items():
             y_pred_base = model.predict(X_test)
             acc_base = accuracy_score(y_test, y_pred_base)
-            rep_base = classification_report(y_test, y_pred_base, target_names=label_encoder.classes_, zero_division=0)
-            
+            rep_base = classification_report(
+                y_test,
+                y_pred_base,
+                target_names=label_encoder.classes_,
+                zero_division=0,
+            )
+
             file.write(f"--- {name} ---\n")
             file.write(f"Accuracy: {acc_base:.4f}\n")
             file.write(rep_base)
@@ -107,17 +112,17 @@ def main():
 
     # Plot Confusion Matrices
     plot_confusion_matrix(
-        y_test, y_pred_ebm, label_encoder.classes_, 
-        "Confusion Matrix - EBM", 
+        y_test, y_pred_ebm, label_encoder.classes_,
+        "Confusion Matrix - EBM",
         f"{PLOT_DIR}/confusion_matrix_ebm.png"
     )
-    
+
     for name, model in baselines.items():
         y_pred_base = model.predict(X_test)
         safe_name = name.lower().replace(" ", "_")
         plot_confusion_matrix(
-            y_test, y_pred_base, label_encoder.classes_, 
-            f"Confusion Matrix - {name}", 
+            y_test, y_pred_base, label_encoder.classes_,
+            f"Confusion Matrix - {name}",
             f"{PLOT_DIR}/confusion_matrix_{safe_name}.png"
         )
 

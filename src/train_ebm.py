@@ -7,7 +7,11 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
-from sklearn.model_selection import train_test_split, StratifiedKFold, cross_validate
+from sklearn.model_selection import (
+    train_test_split,
+    StratifiedKFold,
+    cross_validate,
+)
 from sklearn.preprocessing import LabelEncoder, StandardScaler
 from sklearn.pipeline import make_pipeline
 from sklearn.metrics import (
@@ -88,23 +92,32 @@ def build_ebm_model(params):
 
 
 def get_metrics(y_true, y_pred, y_prob, pos_label):
-    # Precision, recall, dan F1 dihitung untuk kelas Keluar saja (bukan rata-rata weighted)
+    # Precision, recall, dan F1 dihitung untuk kelas Keluar saja (bukan
+    # rata-rata weighted)
     return {
         "Accuracy": accuracy_score(y_true, y_pred),
-        "Precision (Keluar)": precision_score(y_true, y_pred, pos_label=pos_label, zero_division=0),
-        "Recall (Keluar)": recall_score(y_true, y_pred, pos_label=pos_label, zero_division=0),
-        "F1 (Keluar)": f1_score(y_true, y_pred, pos_label=pos_label, zero_division=0),
-        "ROC-AUC": roc_auc_score(y_true, y_prob)
+        "Precision (Keluar)": precision_score(
+            y_true, y_pred, pos_label=pos_label, zero_division=0
+        ),
+        "Recall (Keluar)": recall_score(
+            y_true, y_pred, pos_label=pos_label, zero_division=0
+        ),
+        "F1 (Keluar)": f1_score(
+            y_true, y_pred, pos_label=pos_label, zero_division=0
+        ),
+        "ROC-AUC": roc_auc_score(y_true, y_prob),
     }
 
 
 def mlflow_key(prefix, name):
     # MLflow tidak menerima tanda kurung pada nama metrik
-    return f"{prefix}_{name.lower().replace(' (keluar)', '_keluar').replace('-', '_')}"
+    name = name.lower().replace(" (keluar)", "_keluar").replace("-", "_")
+    return f"{prefix}_{name}"
 
 
 def get_cv_scores(model, X_train, y_train, pos_label):
-    # Stratified 5-fold CV hanya pada data latih; data uji tidak dipakai untuk memilih model
+    # Stratified 5-fold CV hanya pada data latih; data uji tidak dipakai untuk
+    # memilih model
     cv = StratifiedKFold(n_splits=CV_FOLDS, shuffle=True, random_state=42)
     scoring = {
         "accuracy": "accuracy",
@@ -120,7 +133,9 @@ def get_cv_scores(model, X_train, y_train, pos_label):
     return result
 
 
-def plot_and_log_confusion_matrix(y_true, y_pred, classes, title, output_name, target_dir):
+def plot_and_log_confusion_matrix(
+    y_true, y_pred, classes, title, output_name, target_dir
+):
     cm = confusion_matrix(y_true, y_pred)
     disp = ConfusionMatrixDisplay(confusion_matrix=cm, display_labels=classes)
     disp.plot(cmap="Blues")
@@ -138,7 +153,13 @@ def plot_and_log_roc_curve(y_true, y_prob, output_name, target_dir):
     roc_auc = auc(fpr, tpr)
 
     plt.figure()
-    plt.plot(fpr, tpr, color='darkorange', lw=2, label=f'ROC curve (area = {roc_auc:.2f})')
+    plt.plot(
+        fpr,
+        tpr,
+        color='darkorange',
+        lw=2,
+        label=f'ROC curve (area = {roc_auc:.2f})',
+    )
     plt.plot([0, 1], [0, 1], color='navy', lw=2, linestyle='--')
     plt.xlim([0.0, 1.0])
     plt.ylim([0.0, 1.05])
@@ -155,7 +176,9 @@ def plot_and_log_roc_curve(y_true, y_prob, output_name, target_dir):
     mlflow.log_artifact(plot_path)
 
 
-def plot_and_log_combined_roc_curve(y_true, y_probs_dict, output_name, target_dir):
+def plot_and_log_combined_roc_curve(
+    y_true, y_probs_dict, output_name, target_dir
+):
     plt.figure(figsize=(8, 6))
 
     for name, y_prob in y_probs_dict.items():
@@ -180,7 +203,13 @@ def plot_and_log_combined_roc_curve(y_true, y_probs_dict, output_name, target_di
 
 
 def plot_and_log_model_comparison(comparison_df, output_name, target_dir):
-    metrics = ['Accuracy', 'Precision (Keluar)', 'Recall (Keluar)', 'F1 (Keluar)', 'ROC-AUC']
+    metrics = [
+        'Accuracy',
+        'Precision (Keluar)',
+        'Recall (Keluar)',
+        'F1 (Keluar)',
+        'ROC-AUC',
+    ]
     df_plot = comparison_df.set_index('Model')[metrics]
 
     ax = df_plot.plot(kind='bar', figsize=(10, 6), width=0.8)
@@ -198,7 +227,9 @@ def plot_and_log_model_comparison(comparison_df, output_name, target_dir):
     mlflow.log_artifact(plot_path)
 
 
-def plot_and_log_feature_importance(model, title, output_name, csv_name, target_dir):
+def plot_and_log_feature_importance(
+    model, title, output_name, csv_name, target_dir
+):
     global_explanation = model.explain_global()
     global_data = global_explanation.data()
 
@@ -211,9 +242,13 @@ def plot_and_log_feature_importance(model, title, output_name, csv_name, target_
     feature_importance.to_csv(csv_path, index=False)
     mlflow.log_artifact(csv_path)
 
-    top_features = feature_importance.head(10).sort_values(by="Importance", ascending=True)
+    top_features = feature_importance.head(10).sort_values(
+        by="Importance", ascending=True
+    )
     plt.figure(figsize=(10, 6))
-    plt.barh(top_features["Feature"], top_features["Importance"], color='#66b3ff')
+    plt.barh(
+        top_features["Feature"], top_features["Importance"], color='#66b3ff'
+    )
     plt.title(title)
     plt.xlabel("Mean Absolute Score")
     plt.tight_layout()
@@ -236,7 +271,10 @@ def main():
     target_column = "status_mahasiswa"
 
     if target_column not in df.columns:
-        raise ValueError("Kolom target 'status_mahasiswa' tidak ditemukan. Jalankan ulang prepare.py versi 2 kelas.")
+        raise ValueError(
+            "Kolom target 'status_mahasiswa' tidak ditemukan. Jalankan ulang "
+            "prepare.py versi 2 kelas."
+        )
 
     X = df.drop(columns=[target_column])
     y = df[target_column]
@@ -266,10 +304,14 @@ def main():
     # 1. Training Baseline Models
     print("\n--- Training Baseline Models ---")
     baselines = {
-        # LR sensitif terhadap skala fitur, jadi distandarkan dulu agar perbandingan adil
-        "Logistic Regression": make_pipeline(StandardScaler(), LogisticRegression(random_state=42, max_iter=1000)),
+        # LR sensitif terhadap skala fitur, jadi distandarkan dulu agar
+        # perbandingan adil
+        "Logistic Regression": make_pipeline(
+            StandardScaler(),
+            LogisticRegression(random_state=42, max_iter=1000),
+        ),
         "Decision Tree": DecisionTreeClassifier(random_state=42),
-        "Random Forest": RandomForestClassifier(random_state=42)
+        "Random Forest": RandomForestClassifier(random_state=42),
     }
 
     baseline_results = []
@@ -279,7 +321,9 @@ def main():
     for name, model in baselines.items():
         print(f"Melatih {name}...")
 
-        with mlflow.start_run(run_name=f"baseline_{name.lower().replace(' ', '_')}"):
+        with mlflow.start_run(
+            run_name=f"baseline_{name.lower().replace(' ', '_')}"
+        ):
             cv_scores = get_cv_scores(model, X_train, y_train, keluar)
             cv_results.append({"Model": name, **cv_scores})
 
@@ -298,8 +342,13 @@ def main():
             mlflow.log_param("model_type", name)
             mlflow.log_param("is_baseline", True)
 
-            mlflow.log_metrics({f"cv_{key}": value for key, value in cv_scores.items()})
-            mlflow.log_metrics({mlflow_key("test", key): value for key, value in metrics.items()})
+            mlflow.log_metrics({
+                f"cv_{key}": value for key, value in cv_scores.items()
+            })
+            mlflow.log_metrics({
+                mlflow_key("test", key): value
+                for key, value in metrics.items()
+            })
 
             # Confusion matrix baseline tetap di PLOT_DIR untuk skripsi
             plot_and_log_confusion_matrix(
@@ -316,7 +365,9 @@ def main():
             )
 
             # Log Model
-            mlflow.sklearn.log_model(model, "model", serialization_format="cloudpickle")
+            mlflow.sklearn.log_model(
+                model, "model", serialization_format="cloudpickle"
+            )
 
     joblib.dump(trained_baselines, BASELINE_PATH)
 
@@ -329,8 +380,12 @@ def main():
         print(f"\nPercobaan {number}: {params['name']}")
 
         with mlflow.start_run(run_name=params["name"]):
-            cv_scores = get_cv_scores(build_ebm_model(params), X_train, y_train, keluar)
-            cv_results.append({"Model": f"EBM ({params['name']})", **cv_scores})
+            cv_scores = get_cv_scores(
+                build_ebm_model(params), X_train, y_train, keluar
+            )
+            cv_results.append({
+                "Model": f"EBM ({params['name']})", **cv_scores
+            })
 
             mlflow.log_param("model", "ExplainableBoostingClassifier")
             mlflow.log_param("target", "Lulus_vs_Keluar")
@@ -338,15 +393,24 @@ def main():
             mlflow.log_param("random_state", 42)
             mlflow.log_param("interactions", params["interactions"])
             mlflow.log_param("is_baseline", False)
-            mlflow.log_metrics({f"cv_{key}": value for key, value in cv_scores.items()})
+            mlflow.log_metrics({
+                f"cv_{key}": value for key, value in cv_scores.items()
+            })
 
-        print(f"CV F1 (Keluar): {cv_scores['f1_keluar_mean']:.4f} ± {cv_scores['f1_keluar_std']:.4f}")
+        print(
+            f"CV F1 (Keluar): {cv_scores['f1_keluar_mean']:.4f} ± "
+            f"{cv_scores['f1_keluar_std']:.4f}"
+        )
 
-        if best_cv is None or cv_scores["f1_keluar_mean"] > best_cv["f1_keluar_mean"]:
+        if (
+            best_cv is None
+            or cv_scores["f1_keluar_mean"] > best_cv["f1_keluar_mean"]
+        ):
             best_params = params
             best_cv = cv_scores
 
-    # 3. Melatih EBM terpilih dengan seluruh data latih, lalu diuji sekali pada data uji
+    # 3. Melatih EBM terpilih dengan seluruh data latih, lalu diuji sekali pada
+    # data uji
     print(f"\nEBM terpilih: {best_params['name']}")
     best_model = build_ebm_model(best_params)
 
@@ -357,10 +421,16 @@ def main():
         best_result = get_metrics(y_test, best_prediction, best_prob, keluar)
 
         mlflow.log_param("interactions", best_params["interactions"])
-        mlflow.log_metrics({mlflow_key("test", key): value for key, value in best_result.items()})
-        mlflow.sklearn.log_model(best_model, "model", serialization_format="cloudpickle")
+        mlflow.log_metrics({
+            mlflow_key("test", key): value
+            for key, value in best_result.items()
+        })
+        mlflow.sklearn.log_model(
+            best_model, "model", serialization_format="cloudpickle"
+        )
 
-    # Analisis ambang probabilitas: hanya untuk melihat dampaknya, bukan untuk memilih model
+    # Analisis ambang probabilitas: hanya untuk melihat dampaknya, bukan untuk
+    # memilih model
     prob_keluar = best_model.predict_proba(X_test)[:, keluar]
     actual_keluar = y_test == keluar
     threshold_rows = []
@@ -369,9 +439,13 @@ def main():
         threshold_rows.append({
             "Threshold": threshold,
             "Ditandai Keluar": int(flagged.sum()),
-            "Precision (Keluar)": precision_score(actual_keluar, flagged, zero_division=0),
-            "Recall (Keluar)": recall_score(actual_keluar, flagged, zero_division=0),
-            "F1 (Keluar)": f1_score(actual_keluar, flagged, zero_division=0)
+            "Precision (Keluar)": precision_score(
+                actual_keluar, flagged, zero_division=0
+            ),
+            "Recall (Keluar)": recall_score(
+                actual_keluar, flagged, zero_division=0
+            ),
+            "F1 (Keluar)": f1_score(actual_keluar, flagged, zero_division=0),
         })
     threshold_df = pd.DataFrame(threshold_rows)
     threshold_df.to_csv(THRESHOLD_PATH, index=False)
@@ -387,11 +461,15 @@ def main():
     y_probs_all_models["EBM (Best Model)"] = best_prob
 
     # Menambahkan EBM Terbaik ke hasil komparasi
-    baseline_results.append({"Model": f"EBM ({best_params['name']})", **best_result})
+    baseline_results.append({
+        "Model": f"EBM ({best_params['name']})", **best_result
+    })
 
     # Menyimpan perbandingan ke CSV
     comparison_df = pd.DataFrame(baseline_results)
-    comparison_df = comparison_df.sort_values(by="F1 (Keluar)", ascending=False)
+    comparison_df = comparison_df.sort_values(
+        by="F1 (Keluar)", ascending=False
+    )
     comparison_df.to_csv(COMPARISON_PATH, index=False)
 
     report = classification_report(
@@ -407,8 +485,14 @@ def main():
         file.write("Target        : Lulus vs Keluar\n")
         file.write(f"Model terbaik : {best_params['name']}\n")
         file.write(f"Parameter     : {best_params}\n")
-        file.write(f"Dipilih dari  : F1 (Keluar) rata-rata {CV_FOLDS}-fold CV pada data latih\n")
-        file.write(f"CV F1 (Keluar): {best_cv['f1_keluar_mean']:.4f} ± {best_cv['f1_keluar_std']:.4f}\n\n")
+        file.write(
+            f"Dipilih dari  : F1 (Keluar) rata-rata {CV_FOLDS}-fold CV pada "
+            "data latih\n"
+        )
+        file.write(
+            f"CV F1 (Keluar): {best_cv['f1_keluar_mean']:.4f} ± "
+            f"{best_cv['f1_keluar_std']:.4f}\n\n"
+        )
         file.write("Hasil pada data uji (kelas positif = Keluar):\n")
         for key, value in best_result.items():
             file.write(f"{key:<20}: {value:.4f}\n")
@@ -427,10 +511,15 @@ def main():
         mlflow.log_artifact(THRESHOLD_PATH)
 
         # Simpan grafik gabungan komparasi ke PLOT_DIR
-        plot_and_log_combined_roc_curve(y_test, y_probs_all_models, "combined_roc_curve.png", PLOT_DIR)
-        plot_and_log_model_comparison(comparison_df, "model_comparison_chart.png", PLOT_DIR)
+        plot_and_log_combined_roc_curve(
+            y_test, y_probs_all_models, "combined_roc_curve.png", PLOT_DIR
+        )
+        plot_and_log_model_comparison(
+            comparison_df, "model_comparison_chart.png", PLOT_DIR
+        )
 
-        # Ekstrak Confusion Matrix dan Feature Importance dari EBM Terbaik ke PLOT_DIR
+        # Ekstrak Confusion Matrix dan Feature Importance dari EBM Terbaik ke
+        # PLOT_DIR
         plot_and_log_confusion_matrix(
             y_test, best_prediction, label_encoder.classes_,
             f"Confusion Matrix - EBM Final",
