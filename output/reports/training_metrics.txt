@@ -1,11 +1,14 @@
 HASIL TRAINING MODEL EBM
 ========================
 Target        : Lulus vs Keluar
-Model terbaik : ebm_interaction_10
-Parameter     : {'name': 'ebm_interaction_10', 'interactions': 10}
+Model terbaik : ebm_interaction_30
+Parameter     : {'name': 'ebm_interaction_30', 'interactions': 30}
+Dipilih dari  : F1 (Keluar) rata-rata 5-fold CV pada data latih
+CV F1 (Keluar): 0.8801 ± 0.0090
 
-Accuracy      : 0.9091
-Precision     : 0.9110
-Recall        : 0.9091
-F1-score      : 0.9079
-ROC-AUC       : 0.9533
+Hasil pada data uji (kelas positif = Keluar):
+Accuracy            : 0.9022
+Precision (Keluar)  : 0.9209
+Recall (Keluar)     : 0.8204
+F1 (Keluar)         : 0.8678
+ROC-AUC             : 0.9559

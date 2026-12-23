@@ -10,8 +10,8 @@ Admission grade,0.35244212511800227
 Scholarship holder,0.3027374086325235
 Debtor,0.2522769513758692
 Gender,0.20846943545098962
+Course & Curricular units 2nd sem (approved),0.19656174526071912
 Age at enrollment,0.19547214876391583
-Course & Curricular units 2nd sem (grade),0.19339356253476736
 Previous qualification (grade),0.1677910165626607
 Application mode,0.1478327323796524
 Curricular units 2nd sem (evaluations),0.1465384721700024
@@ -21,27 +21,47 @@ Father's occupation,0.11522556403607076
 Curricular units 1st sem (grade),0.11369541693124328
 Curricular units 2nd sem (credited),0.10524996710061478
 Unemployment rate,0.1008666201317212
-Admission grade & Curricular units 2nd sem (approved),0.08629801024878382
-Admission grade & Curricular units 1st sem (approved),0.07617098432949257
+Course & Curricular units 2nd sem (grade),0.0852834331697893
+Curricular units 1st sem (approved) & Curricular units 2nd sem (enrolled),0.06339583221389344
+Admission grade & GDP,0.06327348108239793
 Mother's occupation,0.06299995002204432
-Mother's occupation & Curricular units 1st sem (grade),0.05838387529004226
 Curricular units 1st sem (without evaluations),0.056469617516081996
+Admission grade & Curricular units 2nd sem (approved),0.05364749825197969
 Curricular units 1st sem (evaluations),0.05293949028743964
+Previous qualification (grade) & GDP,0.049307134662629294
+Application mode & Curricular units 1st sem (approved),0.04570829167031123
+Admission grade & Curricular units 1st sem (approved),0.04560279964849275
+Previous qualification (grade) & Curricular units 2nd sem (grade),0.04442504919515587
 Curricular units 1st sem (credited),0.042627126927214674
-Mother's occupation & Scholarship holder,0.03945992926014968
-Admission grade & Curricular units 1st sem (grade),0.03790601600161267
-Admission grade & Curricular units 2nd sem (grade),0.035032099572195705
-Admission grade & Curricular units 1st sem (evaluations),0.03259633493282893
-Mother's occupation & Admission grade,0.0319260604992994
+Application order & Scholarship holder,0.04152298654172014
+Mother's occupation & Curricular units 1st sem (approved),0.040609579664148264
+Course & Mother's occupation,0.039430847703647486
+Previous qualification (grade) & Father's occupation,0.03898941089244936
+Mother's occupation & Curricular units 1st sem (grade),0.0358679060401266
+Age at enrollment & Curricular units 1st sem (grade),0.03458321604036164
+Mother's occupation & Scholarship holder,0.0333730618861772
+Previous qualification (grade) & Father's qualification,0.03152792673220445
+Application order & Previous qualification (grade),0.030649834613385094
 Father's qualification,0.029707250068241084
 International,0.029462651124097225
-Mother's occupation & Curricular units 2nd sem (grade),0.028710517505142544
+Admission grade & Curricular units 2nd sem (grade),0.02860168260782418
 Nacionality,0.028375959360883402
+Admission grade & Curricular units 1st sem (evaluations),0.02765033317011157
+Mother's occupation & Admission grade,0.02695166101060007
+Previous qualification (grade) & Mother's occupation,0.02651614424238993
 Daytime/evening attendance,0.02641055828906632
 Mother's qualification,0.025235302902069153
+Admission grade & Curricular units 2nd sem (enrolled),0.023847701548226644
+Father's occupation & Admission grade,0.023796569248638474
+Mother's occupation & Curricular units 2nd sem (approved),0.023131308218986433
+Application order & Admission grade,0.023012417068675548
 Inflation rate,0.022075829962559367
+Mother's occupation & Curricular units 2nd sem (grade),0.02135548845068726
+Admission grade & Curricular units 2nd sem (evaluations),0.021068856656234113
+Admission grade & Curricular units 1st sem (grade),0.01811748911578335
 Curricular units 2nd sem (without evaluations),0.017703072164849183
 Marital Status,0.016321747073562834
 Application order,0.016175154736252695
+Admission grade & Curricular units 1st sem (enrolled),0.01496821678689022
 Previous qualification,0.010227358647941621
 Educational special needs,0.002616625371910748

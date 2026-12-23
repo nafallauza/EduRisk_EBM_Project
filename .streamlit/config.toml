@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#660066"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3EFF4"
+textColor = "#241A26"
+borderColor = "#E4DEE6"
+showWidgetBorder = true
+font = "sans serif"
+baseRadius = "8px"
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Menyembunyikan tombol Deploy pada tampilan pengguna
+toolbarMode = "minimal"

@@ -1,0 +1,5 @@
+# Kebutuhan pelatihan model, pembuatan grafik, dan pengujian
+-r requirements.txt
+matplotlib==3.10.8
+mlflow==3.11.1
+playwright==1.66.1

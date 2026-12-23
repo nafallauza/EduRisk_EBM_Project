@@ -1,0 +1,727 @@
+status_sebenarnya,prediksi_individual,tingkat_risiko,probabilitas_individual,prediksi_batch,probabilitas_batch
+Keluar,Lulus,aman,"6,5",Lulus,6.47
+Lulus,Lulus,aman,"1,9",Lulus,1.8900000000000001
+Lulus,Lulus,aman,"1,0",Lulus,0.96
+Lulus,Lulus,aman,"0,5",Lulus,0.4699999999999999
+Lulus,Lulus,aman,"1,0",Lulus,1.03
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.96
+Lulus,Lulus,aman,"3,6",Lulus,3.6000000000000005
+Lulus,Lulus,aman,"0,3",Lulus,0.28
+Lulus,Lulus,aman,"5,9",Lulus,5.89
+Lulus,Lulus,aman,"0,2",Lulus,0.18
+Lulus,Lulus,aman,"4,7",Lulus,4.7
+Lulus,Lulus,aman,"1,2",Lulus,1.21
+Lulus,Lulus,aman,"6,0",Lulus,5.95
+Lulus,Lulus,aman,"17,6",Lulus,17.55
+Lulus,Lulus,aman,"6,6",Lulus,6.64
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.92
+Lulus,Lulus,aman,"3,1",Lulus,3.07
+Keluar,Keluar,risiko tinggi,"94,1",Keluar,94.06
+Lulus,Lulus,aman,"3,1",Lulus,3.08
+Lulus,Lulus,aman,"25,9",Lulus,25.869999999999997
+Lulus,Lulus,aman,"2,1",Lulus,2.13
+Lulus,Lulus,aman,"6,6",Lulus,6.64
+Keluar,Lulus,aman,"25,5",Lulus,25.45
+Lulus,Lulus,aman,"7,7",Lulus,7.66
+Keluar,Keluar,risiko tinggi,"96,5",Keluar,96.49
+Lulus,Lulus,aman,"20,5",Lulus,20.47
+Lulus,Lulus,aman,"3,0",Lulus,3.04
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.75
+Lulus,Lulus,aman,"0,1",Lulus,0.15
+Lulus,Lulus,aman,"2,4",Lulus,2.39
+Keluar,Keluar,risiko tinggi,"99,3",Keluar,99.35
+Lulus,Lulus,aman,"2,9",Lulus,2.91
+Lulus,Lulus,aman,"0,4",Lulus,0.42
+Lulus,Lulus,aman,"1,5",Lulus,1.54
+Keluar,Keluar,risiko tinggi,"50,4",Keluar,50.36999999999999
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.83
+Lulus,Lulus,aman,"6,1",Lulus,6.1
+Lulus,Lulus,aman,"0,3",Lulus,0.27
+Lulus,Lulus,aman,"1,2",Lulus,1.19
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.94
+Lulus,Lulus,aman,"3,1",Lulus,3.09
+Lulus,Lulus,aman,"0,6",Lulus,0.64
+Keluar,Lulus,aman,"1,9",Lulus,1.9
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.81
+Lulus,Lulus,aman,"7,4",Lulus,7.39
+Lulus,Lulus,aman,"0,4",Lulus,0.37
+Keluar,Keluar,risiko tinggi,"76,9",Keluar,76.92
+Keluar,Lulus,aman,"7,0",Lulus,7.02
+Lulus,Lulus,aman,"0,5",Lulus,0.52
+Lulus,Lulus,aman,"0,5",Lulus,0.45999999999999996
+Lulus,Lulus,aman,"3,5",Lulus,3.54
+Lulus,Lulus,aman,"0,7",Lulus,0.69
+Keluar,Keluar,risiko tinggi,"99,6",Keluar,99.57
+Keluar,Keluar,risiko tinggi,"72,1",Keluar,72.13
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Lulus,Lulus,waspada,"47,9",Lulus,47.95
+Lulus,Lulus,aman,"6,5",Lulus,6.47
+Keluar,Lulus,aman,"19,9",Lulus,19.88
+Keluar,Keluar,risiko tinggi,"99,4",Keluar,99.41
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.93
+Keluar,Keluar,risiko tinggi,"98,9",Keluar,98.87
+Lulus,Lulus,aman,"2,9",Lulus,2.93
+Keluar,Keluar,risiko tinggi,"95,5",Keluar,95.54
+Lulus,Lulus,aman,"10,1",Lulus,10.07
+Keluar,Keluar,risiko tinggi,"92,5",Keluar,92.48
+Keluar,Keluar,risiko tinggi,"98,4",Keluar,98.43
+Keluar,Keluar,risiko tinggi,"85,2",Keluar,85.24
+Lulus,Lulus,aman,"2,1",Lulus,2.14
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.97
+Keluar,Keluar,risiko tinggi,"99,2",Keluar,99.19
+Lulus,Lulus,aman,"1,6",Lulus,1.5700000000000003
+Lulus,Lulus,aman,"2,2",Lulus,2.17
+Keluar,Lulus,aman,"2,5",Lulus,2.46
+Lulus,Lulus,aman,"1,3",Lulus,1.28
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"0,9",Lulus,0.89
+Lulus,Lulus,aman,"2,2",Lulus,2.24
+Lulus,Lulus,aman,"32,6",Lulus,32.58
+Lulus,Lulus,aman,"2,9",Lulus,2.86
+Lulus,Lulus,aman,"2,8",Lulus,2.78
+Lulus,Lulus,aman,"0,7",Lulus,0.65
+Keluar,Keluar,risiko tinggi,"79,0",Keluar,79.0
+Keluar,Lulus,waspada,"43,7",Lulus,43.7
+Keluar,Keluar,risiko tinggi,"99,5",Keluar,99.49
+Lulus,Lulus,aman,"19,2",Lulus,19.2
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.95
+Lulus,Lulus,aman,"3,0",Lulus,3.02
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.79
+Lulus,Lulus,aman,"7,5",Lulus,7.5
+Lulus,Lulus,aman,"0,5",Lulus,0.48
+Keluar,Keluar,risiko tinggi,"97,6",Keluar,97.6
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.97
+Lulus,Lulus,aman,"0,5",Lulus,0.53
+Lulus,Lulus,aman,"2,0",Lulus,2.01
+Lulus,Lulus,aman,"3,7",Lulus,3.7000000000000006
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.92
+Lulus,Lulus,waspada,"47,0",Lulus,47.01
+Lulus,Lulus,aman,"3,3",Lulus,3.27
+Lulus,Lulus,aman,"28,6",Lulus,28.559999999999995
+Keluar,Lulus,aman,"1,9",Lulus,1.92
+Lulus,Lulus,aman,"0,2",Lulus,0.22
+Lulus,Lulus,aman,"1,4",Lulus,1.42
+Lulus,Lulus,aman,"0,9",Lulus,0.89
+Lulus,Lulus,aman,"5,3",Lulus,5.34
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Keluar,Keluar,risiko tinggi,"90,7",Keluar,90.68
+Keluar,Keluar,risiko tinggi,"98,8",Keluar,98.83
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.97
+Lulus,Lulus,aman,"12,0",Lulus,12.02
+Keluar,Keluar,risiko tinggi,"99,6",Keluar,99.65
+Keluar,Lulus,aman,"23,3",Lulus,23.25
+Lulus,Lulus,aman,"5,3",Lulus,5.27
+Lulus,Lulus,aman,"7,3",Lulus,7.31
+Lulus,Lulus,aman,"3,6",Lulus,3.58
+Lulus,Lulus,aman,"2,7",Lulus,2.73
+Lulus,Lulus,aman,"0,8",Lulus,0.84
+Lulus,Lulus,aman,"0,5",Lulus,0.51
+Lulus,Lulus,aman,"0,8",Lulus,0.8
+Lulus,Lulus,aman,"10,6",Lulus,10.64
+Lulus,Lulus,aman,"1,3",Lulus,1.29
+Keluar,Keluar,risiko tinggi,"94,2",Keluar,94.18
+Lulus,Lulus,aman,"1,0",Lulus,1.01
+Lulus,Lulus,aman,"24,3",Lulus,24.28
+Lulus,Lulus,aman,"20,0",Lulus,20.05
+Lulus,Lulus,aman,"1,7",Lulus,1.69
+Lulus,Lulus,aman,"1,1",Lulus,1.13
+Keluar,Lulus,aman,"8,3",Lulus,8.34
+Keluar,Lulus,aman,"12,8",Lulus,12.75
+Keluar,Keluar,risiko tinggi,"85,3",Keluar,85.35
+Lulus,Lulus,aman,"8,5",Lulus,8.48
+Lulus,Lulus,aman,"4,3",Lulus,4.33
+Keluar,Lulus,waspada,"44,3",Lulus,44.29
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.92
+Lulus,Lulus,aman,"5,7",Lulus,5.73
+Keluar,Keluar,risiko tinggi,"98,5",Keluar,98.45
+Lulus,Lulus,aman,"6,5",Lulus,6.5
+Lulus,Lulus,aman,"2,8",Lulus,2.8
+Lulus,Lulus,aman,"0,1",Lulus,0.13
+Keluar,Keluar,risiko tinggi,"95,1",Keluar,95.13
+Lulus,Lulus,aman,"34,8",Lulus,34.77
+Lulus,Lulus,aman,"1,8",Lulus,1.82
+Lulus,Lulus,aman,"0,8",Lulus,0.76
+Lulus,Lulus,aman,"0,3",Lulus,0.32
+Keluar,Keluar,risiko tinggi,"95,3",Keluar,95.29
+Lulus,Lulus,aman,"0,5",Lulus,0.48
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Lulus,Lulus,aman,"7,3",Lulus,7.33
+Lulus,Lulus,aman,"9,9",Lulus,9.9
+Lulus,Lulus,aman,"2,9",Lulus,2.91
+Lulus,Lulus,aman,"1,2",Lulus,1.17
+Lulus,Lulus,aman,"8,7",Lulus,8.73
+Lulus,Lulus,aman,"1,7",Lulus,1.73
+Keluar,Keluar,risiko tinggi,"96,7",Keluar,96.69
+Lulus,Lulus,aman,"3,7",Lulus,3.6799999999999997
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"0,8",Lulus,0.84
+Lulus,Lulus,aman,"2,5",Lulus,2.53
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"4,4",Lulus,4.39
+Lulus,Lulus,aman,"1,1",Lulus,1.13
+Lulus,Lulus,aman,"0,4",Lulus,0.42
+Lulus,Lulus,aman,"2,2",Lulus,2.2
+Lulus,Lulus,aman,"5,3",Lulus,5.33
+Lulus,Lulus,aman,"0,9",Lulus,0.88
+Keluar,Keluar,risiko tinggi,"62,2",Keluar,62.24000000000001
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.86
+Lulus,Keluar,risiko tinggi,"64,8",Keluar,64.76
+Lulus,Lulus,aman,"2,9",Lulus,2.87
+Lulus,Lulus,aman,"2,1",Lulus,2.1
+Lulus,Lulus,aman,"0,9",Lulus,0.8699999999999999
+Keluar,Keluar,risiko tinggi,"99,3",Keluar,99.33
+Lulus,Lulus,aman,"0,8",Lulus,0.79
+Lulus,Lulus,aman,"3,2",Lulus,3.18
+Keluar,Keluar,risiko tinggi,"76,6",Keluar,76.58
+Keluar,Keluar,risiko tinggi,"99,5",Keluar,99.49
+Lulus,Lulus,aman,"5,9",Lulus,5.87
+Keluar,Keluar,risiko tinggi,"99,7",Keluar,99.73
+Keluar,Keluar,risiko tinggi,"93,7",Keluar,93.71
+Keluar,Keluar,risiko tinggi,"98,7",Keluar,98.66
+Lulus,Lulus,aman,"13,3",Lulus,13.28
+Lulus,Lulus,aman,"3,4",Lulus,3.4300000000000006
+Keluar,Keluar,risiko tinggi,"99,6",Keluar,99.65
+Lulus,Lulus,aman,"4,0",Lulus,3.9599999999999995
+Lulus,Lulus,aman,"2,5",Lulus,2.51
+Lulus,Lulus,aman,"8,7",Lulus,8.65
+Lulus,Lulus,aman,"0,6",Lulus,0.55
+Lulus,Lulus,aman,"22,7",Lulus,22.67
+Lulus,Lulus,aman,"1,0",Lulus,1.02
+Keluar,Keluar,risiko tinggi,"93,9",Keluar,93.94
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.94
+Keluar,Lulus,waspada,"47,6",Lulus,47.64
+Lulus,Keluar,risiko tinggi,"54,9",Keluar,54.94
+Lulus,Lulus,aman,"8,1",Lulus,8.13
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.95
+Lulus,Lulus,aman,"0,3",Lulus,0.31
+Keluar,Keluar,risiko tinggi,"80,9",Keluar,80.88
+Lulus,Lulus,aman,"5,9",Lulus,5.89
+Keluar,Keluar,risiko tinggi,"99,7",Keluar,99.7
+Lulus,Lulus,aman,"0,7",Lulus,0.69
+Lulus,Lulus,aman,"13,1",Lulus,13.119999999999997
+Keluar,Keluar,risiko tinggi,"99,5",Keluar,99.48
+Lulus,Lulus,aman,"3,3",Lulus,3.29
+Keluar,Keluar,risiko tinggi,"99,6",Keluar,99.6
+Lulus,Lulus,aman,"3,4",Lulus,3.37
+Keluar,Keluar,risiko tinggi,"99,1",Keluar,99.14
+Lulus,Lulus,aman,"0,8",Lulus,0.83
+Keluar,Lulus,aman,"8,8",Lulus,8.78
+Lulus,Lulus,aman,"3,5",Lulus,3.47
+Lulus,Lulus,aman,"9,6",Lulus,9.57
+Lulus,Lulus,aman,"1,4",Lulus,1.37
+Lulus,Lulus,aman,"2,0",Lulus,1.9799999999999998
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Lulus,Lulus,aman,"0,1",Lulus,0.14
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.78
+Keluar,Lulus,aman,"9,5",Lulus,9.52
+Lulus,Lulus,aman,"0,7",Lulus,0.65
+Lulus,Lulus,aman,"0,3",Lulus,0.34
+Keluar,Keluar,risiko tinggi,"98,5",Keluar,98.52
+Lulus,Lulus,aman,"0,7",Lulus,0.69
+Lulus,Lulus,aman,"0,4",Lulus,0.37
+Keluar,Keluar,risiko tinggi,"98,5",Keluar,98.48
+Lulus,Lulus,aman,"3,3",Lulus,3.32
+Keluar,Lulus,aman,"3,7",Lulus,3.72
+Lulus,Lulus,aman,"2,5",Lulus,2.5
+Keluar,Keluar,risiko tinggi,"98,4",Keluar,98.41
+Keluar,Keluar,risiko tinggi,"99,0",Keluar,99.03
+Lulus,Lulus,aman,"0,8",Lulus,0.76
+Keluar,Lulus,aman,"34,3",Lulus,34.28
+Lulus,Lulus,aman,"1,6",Lulus,1.6500000000000001
+Lulus,Lulus,aman,"4,6",Lulus,4.62
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.87
+Lulus,Lulus,aman,"5,1",Lulus,5.06
+Lulus,Lulus,aman,"6,5",Lulus,6.54
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.89
+Lulus,Lulus,aman,"23,4",Lulus,23.36
+Lulus,Lulus,aman,"18,2",Lulus,18.24
+Lulus,Lulus,aman,"7,9",Lulus,7.870000000000001
+Keluar,Keluar,risiko tinggi,"89,5",Keluar,89.45
+Keluar,Keluar,risiko tinggi,"99,2",Keluar,99.21
+Keluar,Lulus,aman,"1,7",Lulus,1.73
+Lulus,Lulus,aman,"2,5",Lulus,2.5
+Keluar,Lulus,aman,"4,2",Lulus,4.15
+Keluar,Keluar,risiko tinggi,"94,2",Keluar,94.21
+Lulus,Lulus,aman,"22,9",Lulus,22.87
+Lulus,Lulus,aman,"2,2",Lulus,2.16
+Lulus,Lulus,aman,"2,2",Lulus,2.25
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.76
+Lulus,Lulus,aman,"1,2",Lulus,1.18
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Keluar,Lulus,aman,"31,3",Lulus,31.290000000000003
+Lulus,Lulus,aman,"5,2",Lulus,5.21
+Lulus,Lulus,aman,"0,3",Lulus,0.34
+Lulus,Lulus,aman,"1,8",Lulus,1.76
+Lulus,Lulus,aman,"0,5",Lulus,0.54
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"0,9",Lulus,0.86
+Keluar,Lulus,aman,"0,5",Lulus,0.5
+Keluar,Keluar,risiko tinggi,"97,8",Keluar,97.8
+Keluar,Lulus,aman,"4,4",Lulus,4.37
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.93
+Lulus,Lulus,aman,"1,0",Lulus,1.04
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.96
+Lulus,Lulus,aman,"2,5",Lulus,2.45
+Lulus,Lulus,aman,"15,5",Lulus,15.5
+Lulus,Lulus,aman,"0,4",Lulus,0.4
+Lulus,Lulus,aman,"18,9",Lulus,18.85
+Keluar,Keluar,risiko tinggi,"88,9",Keluar,88.92
+Lulus,Lulus,aman,"7,9",Lulus,7.9399999999999995
+Keluar,Keluar,risiko tinggi,"95,2",Keluar,95.17
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.84
+Lulus,Lulus,aman,"2,7",Lulus,2.75
+Keluar,Keluar,risiko tinggi,"96,9",Keluar,96.93
+Keluar,Lulus,aman,"33,7",Lulus,33.66
+Keluar,Keluar,risiko tinggi,"96,9",Keluar,96.93
+Lulus,Lulus,aman,"2,8",Lulus,2.79
+Lulus,Lulus,aman,"0,8",Lulus,0.83
+Lulus,Lulus,aman,"2,6",Lulus,2.56
+Lulus,Lulus,aman,"0,5",Lulus,0.45999999999999996
+Lulus,Lulus,aman,"1,7",Lulus,1.72
+Lulus,Lulus,aman,"1,2",Lulus,1.2
+Lulus,Lulus,aman,"29,7",Lulus,29.710000000000004
+Lulus,Lulus,aman,"3,2",Lulus,3.2
+Keluar,Lulus,aman,"6,1",Lulus,6.06
+Keluar,Keluar,risiko tinggi,"99,0",Keluar,98.96
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Lulus,Lulus,aman,"0,4",Lulus,0.4099999999999999
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.87
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.82
+Keluar,Keluar,risiko tinggi,"66,5",Keluar,66.46
+Keluar,Keluar,risiko tinggi,"99,0",Keluar,98.96
+Lulus,Lulus,waspada,"50,0",Lulus,49.98
+Lulus,Lulus,aman,"6,3",Lulus,6.29
+Lulus,Lulus,aman,"7,8",Lulus,7.79
+Lulus,Lulus,aman,"0,4",Lulus,0.4
+Lulus,Lulus,aman,"0,9",Lulus,0.88
+Lulus,Lulus,aman,"1,4",Lulus,1.36
+Lulus,Lulus,aman,"5,2",Lulus,5.18
+Lulus,Lulus,aman,"5,4",Lulus,5.4
+Lulus,Lulus,aman,"29,5",Lulus,29.5
+Keluar,Lulus,aman,"2,5",Lulus,2.46
+Lulus,Lulus,aman,"&lt; 0,1",Lulus,0.08
+Lulus,Lulus,aman,"0,8",Lulus,0.76
+Lulus,Lulus,aman,"1,4",Lulus,1.38
+Lulus,Lulus,aman,"2,5",Lulus,2.51
+Lulus,Lulus,aman,"19,9",Lulus,19.91
+Lulus,Lulus,aman,"2,0",Lulus,1.9900000000000002
+Lulus,Lulus,aman,"0,3",Lulus,0.26
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.87
+Keluar,Keluar,risiko tinggi,"87,8",Keluar,87.77
+Lulus,Lulus,aman,"13,1",Lulus,13.100000000000001
+Lulus,Lulus,aman,"13,1",Lulus,13.11
+Lulus,Lulus,aman,"0,9",Lulus,0.93
+Keluar,Keluar,risiko tinggi,"99,6",Keluar,99.63
+Keluar,Keluar,risiko tinggi,"85,5",Keluar,85.52
+Lulus,Lulus,aman,"0,8",Lulus,0.77
+Lulus,Lulus,waspada,"47,6",Lulus,47.64
+Lulus,Lulus,aman,"13,5",Lulus,13.449999999999998
+Lulus,Lulus,aman,"0,4",Lulus,0.42
+Lulus,Lulus,aman,"2,5",Lulus,2.51
+Lulus,Keluar,risiko tinggi,"54,4",Keluar,54.39000000000001
+Lulus,Lulus,aman,"0,8",Lulus,0.77
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.91
+Lulus,Lulus,aman,"0,8",Lulus,0.8
+Keluar,Keluar,risiko tinggi,"99,2",Keluar,99.24
+Keluar,Lulus,waspada,"44,3",Lulus,44.28
+Keluar,Keluar,risiko tinggi,"90,9",Keluar,90.87
+Keluar,Keluar,risiko tinggi,"95,5",Keluar,95.45
+Lulus,Lulus,aman,"1,8",Lulus,1.8399999999999999
+Lulus,Lulus,aman,"12,0",Lulus,11.99
+Lulus,Lulus,aman,"2,0",Lulus,1.9799999999999998
+Lulus,Lulus,aman,"0,2",Lulus,0.24
+Lulus,Keluar,risiko tinggi,"61,6",Keluar,61.59
+Lulus,Lulus,aman,"12,1",Lulus,12.08
+Lulus,Lulus,aman,"2,2",Lulus,2.19
+Lulus,Lulus,aman,"6,2",Lulus,6.24
+Lulus,Lulus,waspada,"48,5",Lulus,48.53
+Lulus,Lulus,aman,"5,9",Lulus,5.91
+Lulus,Lulus,aman,"10,9",Lulus,10.86
+Keluar,Keluar,risiko tinggi,"80,7",Keluar,80.68
+Lulus,Lulus,aman,"19,9",Lulus,19.87
+Lulus,Lulus,aman,"0,7",Lulus,0.74
+Lulus,Lulus,aman,"0,3",Lulus,0.3
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Keluar,Keluar,risiko tinggi,"98,5",Keluar,98.5
+Lulus,Lulus,aman,"0,7",Lulus,0.66
+Keluar,Lulus,aman,"8,0",Lulus,8.03
+Lulus,Lulus,aman,"4,6",Lulus,4.59
+Keluar,Keluar,risiko tinggi,"93,0",Keluar,93.05
+Keluar,Lulus,aman,"6,3",Lulus,6.34
+Keluar,Keluar,risiko tinggi,"98,9",Keluar,98.85
+Lulus,Lulus,aman,"13,0",Lulus,12.960000000000003
+Lulus,Lulus,aman,"2,2",Lulus,2.18
+Lulus,Lulus,aman,"1,0",Lulus,1.04
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"0,4",Lulus,0.42
+Lulus,Lulus,aman,"6,0",Lulus,6.01
+Lulus,Lulus,aman,"3,0",Lulus,3.01
+Lulus,Lulus,aman,"6,2",Lulus,6.22
+Lulus,Lulus,aman,"10,1",Lulus,10.05
+Lulus,Lulus,aman,"0,7",Lulus,0.7
+Lulus,Lulus,aman,"0,9",Lulus,0.9199999999999999
+Keluar,Keluar,risiko tinggi,"61,1",Keluar,61.14000000000001
+Keluar,Keluar,risiko tinggi,"99,2",Keluar,99.19
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.97
+Lulus,Lulus,aman,"7,1",Lulus,7.08
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.94
+Lulus,Lulus,aman,"1,1",Lulus,1.1
+Lulus,Lulus,aman,"12,8",Lulus,12.770000000000001
+Lulus,Lulus,aman,"3,3",Lulus,3.34
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.75
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.96
+Lulus,Lulus,aman,"0,2",Lulus,0.24
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.96
+Lulus,Lulus,aman,"0,3",Lulus,0.25
+Keluar,Keluar,risiko tinggi,"96,6",Keluar,96.64
+Keluar,Lulus,aman,"24,0",Lulus,23.96
+Lulus,Lulus,aman,"14,8",Lulus,14.84
+Lulus,Lulus,aman,"2,8",Lulus,2.79
+Lulus,Lulus,aman,"13,7",Lulus,13.69
+Keluar,Lulus,aman,"3,5",Lulus,3.46
+Keluar,Lulus,aman,"6,7",Lulus,6.7
+Lulus,Lulus,aman,"0,7",Lulus,0.73
+Keluar,Keluar,risiko tinggi,"78,9",Keluar,78.87
+Lulus,Lulus,aman,"1,7",Lulus,1.67
+Lulus,Lulus,aman,"0,5",Lulus,0.53
+Lulus,Lulus,aman,"0,3",Lulus,0.28
+Keluar,Lulus,aman,"12,2",Lulus,12.16
+Lulus,Lulus,aman,"0,8",Lulus,0.8199999999999998
+Lulus,Lulus,aman,"4,3",Lulus,4.3
+Keluar,Keluar,risiko tinggi,"98,4",Keluar,98.39
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.85
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.95
+Lulus,Lulus,aman,"2,3",Lulus,2.26
+Keluar,Lulus,waspada,"45,1",Lulus,45.06
+Lulus,Lulus,aman,"10,0",Lulus,10.04
+Keluar,Lulus,aman,"26,3",Lulus,26.32
+Keluar,Keluar,risiko tinggi,"91,7",Keluar,91.72
+Keluar,Keluar,risiko tinggi,"81,7",Keluar,81.74
+Lulus,Lulus,aman,"2,1",Lulus,2.13
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.84
+Keluar,Keluar,risiko tinggi,"99,1",Keluar,99.06
+Lulus,Lulus,aman,"&lt; 0,1",Lulus,0.01
+Lulus,Lulus,aman,"10,9",Lulus,10.9
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"8,2",Lulus,8.25
+Keluar,Keluar,risiko tinggi,"89,9",Keluar,89.87
+Lulus,Keluar,risiko tinggi,"78,0",Keluar,78.01
+Lulus,Lulus,aman,"0,5",Lulus,0.52
+Lulus,Lulus,aman,"5,7",Lulus,5.74
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.97
+Lulus,Lulus,aman,"2,7",Lulus,2.7
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.95
+Lulus,Lulus,aman,"0,8",Lulus,0.79
+Lulus,Lulus,aman,"0,4",Lulus,0.44
+Keluar,Keluar,risiko tinggi,"79,5",Keluar,79.47
+Keluar,Lulus,waspada,"40,1",Lulus,40.12
+Lulus,Lulus,aman,"11,5",Lulus,11.49
+Lulus,Lulus,aman,"3,0",Lulus,2.99
+Lulus,Lulus,aman,"5,6",Lulus,5.65
+Keluar,Keluar,risiko tinggi,"99,1",Keluar,99.1
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.89
+Lulus,Lulus,aman,"20,7",Lulus,20.66
+Lulus,Lulus,aman,"7,0",Lulus,6.950000000000001
+Lulus,Lulus,aman,"2,3",Lulus,2.26
+Keluar,Lulus,aman,"35,9",Lulus,35.88
+Lulus,Lulus,aman,"0,2",Lulus,0.2
+Lulus,Lulus,aman,"1,3",Lulus,1.25
+Lulus,Lulus,aman,"5,2",Lulus,5.24
+Lulus,Lulus,aman,"0,5",Lulus,0.45999999999999996
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.83
+Keluar,Lulus,aman,"6,4",Lulus,6.41
+Lulus,Lulus,aman,"1,3",Lulus,1.28
+Lulus,Lulus,aman,"4,2",Lulus,4.2
+Lulus,Lulus,aman,"8,3",Lulus,8.28
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Keluar,Keluar,risiko tinggi,"86,1",Keluar,86.11
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Keluar,Keluar,risiko tinggi,"94,3",Keluar,94.33
+Lulus,Lulus,aman,"2,5",Lulus,2.51
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Keluar,Keluar,risiko tinggi,"99,3",Keluar,99.33
+Keluar,Keluar,risiko tinggi,"98,8",Keluar,98.85
+Lulus,Lulus,aman,"24,9",Lulus,24.93
+Lulus,Lulus,aman,"29,5",Lulus,29.469999999999995
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.95
+Keluar,Lulus,aman,"12,0",Lulus,11.96
+Lulus,Lulus,aman,"3,2",Lulus,3.2099999999999995
+Lulus,Lulus,aman,"4,3",Lulus,4.34
+Lulus,Lulus,aman,"1,5",Lulus,1.54
+Lulus,Lulus,aman,"8,7",Lulus,8.73
+Lulus,Lulus,aman,"21,0",Lulus,20.97
+Lulus,Lulus,aman,"1,2",Lulus,1.15
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.76
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.96
+Lulus,Lulus,aman,"0,7",Lulus,0.72
+Lulus,Lulus,aman,"22,7",Lulus,22.72
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"36,6",Lulus,36.62
+Lulus,Lulus,aman,"2,2",Lulus,2.2
+Keluar,Lulus,aman,"24,4",Lulus,24.35
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.91
+Keluar,Keluar,risiko tinggi,"95,9",Keluar,95.88
+Lulus,Lulus,aman,"6,8",Lulus,6.819999999999999
+Lulus,Lulus,aman,"5,4",Lulus,5.45
+Lulus,Lulus,aman,"5,1",Lulus,5.05
+Lulus,Lulus,aman,"2,8",Lulus,2.85
+Lulus,Lulus,aman,"2,7",Lulus,2.65
+Lulus,Lulus,aman,"1,1",Lulus,1.07
+Keluar,Lulus,aman,"19,6",Lulus,19.61
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"0,6",Lulus,0.63
+Keluar,Lulus,aman,"7,6",Lulus,7.61
+Lulus,Lulus,aman,"5,0",Lulus,4.97
+Keluar,Lulus,aman,"29,8",Lulus,29.799999999999997
+Lulus,Lulus,aman,"1,0",Lulus,0.98
+Lulus,Lulus,aman,"0,6",Lulus,0.58
+Lulus,Lulus,aman,"4,6",Lulus,4.64
+Lulus,Lulus,aman,"6,4",Lulus,6.36
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.92
+Lulus,Lulus,aman,"9,5",Lulus,9.49
+Lulus,Lulus,aman,"6,5",Lulus,6.5
+Keluar,Keluar,risiko tinggi,"99,3",Keluar,99.29
+Keluar,Keluar,risiko tinggi,"98,4",Keluar,98.41
+Lulus,Lulus,aman,"4,2",Lulus,4.23
+Lulus,Keluar,risiko tinggi,"59,6",Keluar,59.61
+Lulus,Lulus,aman,"1,1",Lulus,1.13
+Lulus,Lulus,aman,"0,6",Lulus,0.56
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"36,6",Lulus,36.57
+Lulus,Lulus,aman,"5,2",Lulus,5.19
+Lulus,Lulus,aman,"2,5",Lulus,2.5
+Lulus,Lulus,aman,"0,2",Lulus,0.2
+Keluar,Keluar,risiko tinggi,"99,0",Keluar,99.01
+Keluar,Keluar,risiko tinggi,"99,0",Keluar,98.96
+Keluar,Lulus,aman,"3,5",Lulus,3.5000000000000004
+Lulus,Lulus,aman,"2,5",Lulus,2.52
+Lulus,Lulus,aman,"3,1",Lulus,3.1
+Lulus,Lulus,waspada,"47,9",Lulus,47.88
+Keluar,Keluar,risiko tinggi,"91,5",Keluar,91.51
+Lulus,Lulus,aman,"0,9",Lulus,0.89
+Lulus,Lulus,aman,"34,7",Lulus,34.72
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.92
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.91
+Lulus,Lulus,aman,"0,3",Lulus,0.3
+Lulus,Lulus,aman,"0,5",Lulus,0.51
+Lulus,Lulus,aman,"0,9",Lulus,0.91
+Keluar,Keluar,risiko tinggi,"97,2",Keluar,97.22
+Keluar,Keluar,risiko tinggi,"99,5",Keluar,99.52
+Keluar,Keluar,risiko tinggi,"96,2",Keluar,96.23
+Lulus,Lulus,aman,"10,3",Lulus,10.25
+Lulus,Lulus,aman,"1,2",Lulus,1.21
+Lulus,Lulus,aman,"2,9",Lulus,2.86
+Lulus,Lulus,aman,"2,9",Lulus,2.94
+Keluar,Lulus,aman,"4,5",Lulus,4.48
+Lulus,Lulus,aman,"1,8",Lulus,1.83
+Lulus,Lulus,aman,"1,0",Lulus,1.03
+Lulus,Lulus,aman,"17,0",Lulus,17.03
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.87
+Lulus,Lulus,aman,"5,4",Lulus,5.4
+Lulus,Lulus,aman,"3,2",Lulus,3.15
+Keluar,Keluar,risiko tinggi,"91,5",Keluar,91.53
+Keluar,Keluar,risiko tinggi,"99,7",Keluar,99.69
+Lulus,Lulus,aman,"7,0",Lulus,6.98
+Keluar,Keluar,risiko tinggi,"97,6",Keluar,97.6
+Keluar,Keluar,risiko tinggi,"99,1",Keluar,99.09
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.84
+Lulus,Lulus,aman,"2,0",Lulus,1.97
+Lulus,Keluar,risiko tinggi,"51,0",Keluar,50.95
+Lulus,Lulus,aman,"4,7",Lulus,4.71
+Keluar,Keluar,risiko tinggi,"92,6",Keluar,92.64
+Keluar,Keluar,risiko tinggi,"90,6",Keluar,90.57
+Lulus,Keluar,risiko tinggi,"63,1",Keluar,63.080000000000005
+Keluar,Keluar,risiko tinggi,"98,3",Keluar,98.28
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.76
+Lulus,Lulus,aman,"4,2",Lulus,4.19
+Keluar,Keluar,risiko tinggi,"90,9",Keluar,90.91
+Lulus,Lulus,aman,"10,7",Lulus,10.73
+Lulus,Lulus,aman,"2,4",Lulus,2.42
+Keluar,Keluar,risiko tinggi,"99,7",Keluar,99.74
+Keluar,Keluar,risiko tinggi,"92,3",Keluar,92.32
+Lulus,Lulus,aman,"11,9",Lulus,11.94
+Keluar,Keluar,risiko tinggi,"99,6",Keluar,99.55
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.94
+Lulus,Lulus,aman,"9,9",Lulus,9.93
+Lulus,Lulus,aman,"0,4",Lulus,0.39
+Lulus,Lulus,aman,"11,2",Lulus,11.24
+Lulus,Lulus,aman,"&lt; 0,1",Lulus,0.08
+Lulus,Lulus,aman,"1,1",Lulus,1.05
+Lulus,Lulus,aman,"2,5",Lulus,2.5
+Lulus,Lulus,aman,"0,4",Lulus,0.38
+Keluar,Keluar,risiko tinggi,"90,9",Keluar,90.91
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Lulus,Keluar,risiko tinggi,"85,7",Keluar,85.74
+Lulus,Lulus,aman,"0,9",Lulus,0.95
+Lulus,Lulus,aman,"0,9",Lulus,0.9399999999999998
+Lulus,Lulus,aman,"3,3",Lulus,3.27
+Keluar,Keluar,risiko tinggi,"93,2",Keluar,93.15
+Keluar,Keluar,risiko tinggi,"99,7",Keluar,99.69
+Keluar,Keluar,risiko tinggi,"95,6",Keluar,95.64
+Lulus,Lulus,aman,"0,7",Lulus,0.69
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.96
+Keluar,Keluar,risiko tinggi,"99,5",Keluar,99.54
+Lulus,Lulus,aman,"3,7",Lulus,3.66
+Lulus,Lulus,aman,"0,4",Lulus,0.4099999999999999
+Lulus,Lulus,aman,"1,5",Lulus,1.46
+Lulus,Lulus,aman,"0,8",Lulus,0.8199999999999998
+Lulus,Lulus,aman,"0,3",Lulus,0.33
+Keluar,Keluar,risiko tinggi,"98,2",Keluar,98.17
+Keluar,Keluar,risiko tinggi,"92,9",Keluar,92.9
+Keluar,Lulus,aman,"26,8",Lulus,26.77
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.93
+Lulus,Lulus,aman,"2,8",Lulus,2.85
+Lulus,Lulus,aman,"3,5",Lulus,3.53
+Lulus,Lulus,aman,"4,6",Lulus,4.64
+Lulus,Lulus,aman,"0,5",Lulus,0.5
+Lulus,Lulus,aman,"18,7",Lulus,18.69
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"1,5",Lulus,1.5
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"1,0",Lulus,1.03
+Lulus,Lulus,aman,"1,3",Lulus,1.27
+Lulus,Lulus,aman,"1,0",Lulus,0.9899999999999999
+Lulus,Lulus,aman,"21,1",Lulus,21.11
+Keluar,Keluar,risiko tinggi,"54,7",Keluar,54.74
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.82
+Keluar,Lulus,aman,"2,7",Lulus,2.75
+Lulus,Lulus,aman,"2,5",Lulus,2.49
+Keluar,Keluar,risiko tinggi,"61,5",Keluar,61.51
+Lulus,Lulus,aman,"14,8",Lulus,14.82
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.86
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"1,4",Lulus,1.38
+Lulus,Lulus,aman,"1,0",Lulus,0.9899999999999999
+Keluar,Lulus,waspada,"46,5",Lulus,46.51
+Lulus,Lulus,aman,"8,0",Lulus,7.960000000000001
+Keluar,Lulus,aman,"22,0",Lulus,21.98
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.81
+Lulus,Lulus,aman,"3,1",Lulus,3.1300000000000003
+Keluar,Keluar,risiko tinggi,"67,7",Keluar,67.67
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.95
+Lulus,Lulus,aman,"0,8",Lulus,0.84
+Lulus,Lulus,aman,"1,3",Lulus,1.28
+Keluar,Keluar,risiko tinggi,"99,3",Keluar,99.26
+Lulus,Lulus,aman,"28,1",Lulus,28.08
+Lulus,Lulus,aman,"2,2",Lulus,2.24
+Lulus,Lulus,aman,"8,9",Lulus,8.88
+Keluar,Lulus,waspada,"49,7",Lulus,49.71
+Lulus,Lulus,aman,"0,4",Lulus,0.39
+Lulus,Lulus,aman,"38,6",Lulus,38.62
+Lulus,Lulus,aman,"3,8",Lulus,3.7800000000000002
+Lulus,Lulus,aman,"7,4",Lulus,7.400000000000001
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"1,5",Lulus,1.54
+Keluar,Lulus,aman,"5,8",Lulus,5.77
+Lulus,Lulus,aman,"1,7",Lulus,1.7000000000000002
+Lulus,Lulus,aman,"6,2",Lulus,6.16
+Lulus,Lulus,aman,"2,2",Lulus,2.16
+Lulus,Lulus,aman,"1,1",Lulus,1.09
+Keluar,Lulus,aman,"4,8",Lulus,4.85
+Keluar,Keluar,risiko tinggi,"97,3",Keluar,97.28
+Keluar,Lulus,aman,"32,2",Lulus,32.19
+Lulus,Lulus,aman,"1,9",Lulus,1.91
+Lulus,Lulus,aman,"4,5",Lulus,4.46
+Lulus,Lulus,waspada,"41,6",Lulus,41.57
+Lulus,Lulus,waspada,"40,5",Lulus,40.5
+Lulus,Lulus,aman,"1,0",Lulus,0.9899999999999999
+Keluar,Keluar,risiko tinggi,"97,1",Keluar,97.07
+Keluar,Keluar,risiko tinggi,"94,7",Keluar,94.72
+Lulus,Lulus,aman,"0,5",Lulus,0.48
+Lulus,Lulus,aman,"1,7",Lulus,1.69
+Lulus,Lulus,aman,"29,0",Lulus,28.970000000000002
+Lulus,Lulus,aman,"4,3",Lulus,4.33
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.96
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.98
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.79
+Lulus,Lulus,aman,"6,8",Lulus,6.79
+Keluar,Keluar,risiko tinggi,"61,8",Keluar,61.75999999999999
+Lulus,Lulus,aman,"2,3",Lulus,2.3
+Lulus,Lulus,aman,"1,1",Lulus,1.11
+Keluar,Keluar,risiko tinggi,"70,2",Keluar,70.17
+Lulus,Lulus,aman,"0,9",Lulus,0.89
+Keluar,Lulus,aman,"39,5",Lulus,39.5
+Lulus,Lulus,aman,"2,6",Lulus,2.59
+Keluar,Lulus,aman,"19,4",Lulus,19.41
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.86
+Lulus,Lulus,aman,"2,9",Lulus,2.86
+Keluar,Lulus,aman,"7,1",Lulus,7.13
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.77
+Lulus,Lulus,aman,"3,4",Lulus,3.44
+Lulus,Lulus,aman,"0,9",Lulus,0.9199999999999999
+Keluar,Lulus,waspada,"42,1",Lulus,42.07
+Lulus,Lulus,aman,"3,5",Lulus,3.53
+Keluar,Keluar,risiko tinggi,"99,6",Keluar,99.64
+Lulus,Lulus,aman,"0,9",Lulus,0.91
+Keluar,Keluar,risiko tinggi,"91,8",Keluar,91.81
+Keluar,Keluar,risiko tinggi,"99,4",Keluar,99.41
+Lulus,Lulus,aman,"16,4",Lulus,16.4
+Lulus,Lulus,aman,"0,7",Lulus,0.75
+Lulus,Lulus,aman,"3,7",Lulus,3.6900000000000004
+Lulus,Lulus,aman,"1,3",Lulus,1.3
+Keluar,Keluar,risiko tinggi,"91,3",Keluar,91.32
+Lulus,Lulus,aman,"2,3",Lulus,2.28
+Lulus,Lulus,aman,"2,7",Lulus,2.65
+Lulus,Lulus,aman,"2,0",Lulus,2.0
+Lulus,Lulus,aman,"4,8",Lulus,4.79
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.95
+Keluar,Keluar,risiko tinggi,"97,7",Keluar,97.71
+Lulus,Lulus,aman,"1,4",Lulus,1.4
+Lulus,Lulus,aman,"2,1",Lulus,2.08
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Keluar,Keluar,risiko tinggi,"99,9",Keluar,99.87
+Lulus,Lulus,waspada,"42,3",Lulus,42.32
+Lulus,Lulus,aman,"1,9",Lulus,1.8500000000000003
+Keluar,Lulus,aman,"11,5",Lulus,11.47
+Lulus,Lulus,aman,"1,0",Lulus,1.05
+Lulus,Lulus,aman,"7,4",Lulus,7.400000000000001
+Lulus,Lulus,aman,"2,2",Lulus,2.23
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.96
+Lulus,Lulus,aman,"2,2",Lulus,2.25
+Keluar,Keluar,risiko tinggi,"67,6",Keluar,67.63
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.99
+Lulus,Lulus,aman,"0,6",Lulus,0.62
+Lulus,Lulus,aman,"2,0",Lulus,1.9900000000000002
+Lulus,Lulus,aman,"3,9",Lulus,3.9
+Keluar,Lulus,aman,"16,6",Lulus,16.57
+Keluar,Lulus,aman,"0,5",Lulus,0.45999999999999996
+Lulus,Lulus,aman,"5,9",Lulus,5.85
+Keluar,Keluar,risiko tinggi,"99,7",Keluar,99.69
+Keluar,Keluar,risiko tinggi,"99,4",Keluar,99.36
+Lulus,Lulus,aman,"4,3",Lulus,4.27
+Lulus,Lulus,aman,"0,4",Lulus,0.4
+Lulus,Lulus,aman,"2,2",Lulus,2.22
+Lulus,Lulus,aman,"3,1",Lulus,3.07
+Lulus,Lulus,aman,"2,4",Lulus,2.36
+Lulus,Lulus,aman,"10,3",Lulus,10.32
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.94
+Keluar,Keluar,risiko tinggi,"99,8",Keluar,99.78
+Lulus,Lulus,aman,"8,6",Lulus,8.65
+Lulus,Lulus,aman,"0,6",Lulus,0.62
+Lulus,Lulus,aman,"1,7",Lulus,1.67
+Lulus,Lulus,aman,"&lt; 0,1",Lulus,0.06
+Lulus,Lulus,waspada,"45,5",Lulus,45.52
+Lulus,Lulus,aman,"1,1",Lulus,1.09
+Keluar,Lulus,aman,"16,1",Lulus,16.1
+Lulus,Lulus,aman,"6,2",Lulus,6.2
+Lulus,Lulus,aman,"4,6",Lulus,4.62
+Lulus,Lulus,aman,"7,5",Lulus,7.539999999999999
+Lulus,Lulus,aman,"0,7",Lulus,0.7
+Keluar,Keluar,risiko tinggi,"&gt; 99,9",Keluar,99.94
+Lulus,Lulus,waspada,"47,4",Lulus,47.35
+Keluar,Keluar,risiko tinggi,"99,6",Keluar,99.6
+Lulus,Lulus,aman,"0,9",Lulus,0.89
+Lulus,Lulus,aman,"6,7",Lulus,6.660000000000001
+Keluar,Lulus,aman,"36,0",Lulus,36.04
+Keluar,Lulus,aman,"0,8",Lulus,0.83
+Lulus,Lulus,aman,"3,0",Lulus,3.02
+Lulus,Lulus,aman,"1,6",Lulus,1.6
+Lulus,Lulus,aman,"0,3",Lulus,0.35
+Lulus,Lulus,aman,"14,9",Lulus,14.85
+Lulus,Lulus,aman,"2,0",Lulus,2.04
+Lulus,Lulus,aman,"2,1",Lulus,2.05
+Lulus,Lulus,aman,"1,3",Lulus,1.3
+Lulus,Lulus,aman,"5,4",Lulus,5.45
+Keluar,Keluar,risiko tinggi,"95,4",Keluar,95.4

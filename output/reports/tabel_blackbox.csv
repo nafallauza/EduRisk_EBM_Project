@@ -1,0 +1,9 @@
+No,Skenario,Hasil yang diharapkan,Status
+1,Membuka dashboard,"Judul dan 4 menu (Ringkasan, Analisis individual, Analisis global, Analisis batch) tampil",Berhasil
+2,"Analisis individual dengan data mahasiswa berprestasi baik (6 dari 6 MK lulus, IP 3,00, biaya kuliah tepat waktu)",Status aman dan probabilitas keluar tampil,Berhasil
+3,Mengisi MK lulus (9) lebih banyak dari MK diambil (6),Muncul pesan kesalahan dan prediksi tidak dijalankan,Berhasil
+4,"Analisis individual dengan data berisiko (2 dan 0 MK lulus, IP smt 2 = 0, biaya kuliah tidak tepat waktu)","Status risiko tinggi, grafik faktor penentu, dan rekomendasi tindak lanjut tampil",Berhasil
+5,Membuka menu Analisis global,Grafik 10 fitur terpenting dan arah pengaruh fitur tampil,Berhasil
+6,Mengunduh template CSV lalu mengunggahnya kembali,"Tabel hasil prediksi, jumlah mahasiswa yang perlu diwaspadai, dan rekomendasi utama tampil",Berhasil
+7,Mengunggah CSV yang kolomnya tidak sesuai template,Muncul pesan format CSV belum sesuai,Berhasil
+8,Mengunggah CSV berisi 726 data uji,"Jumlah data, grafik tingkat risiko, grafik faktor risiko utama, dan daftar prioritas pemantauan tampil",Berhasil

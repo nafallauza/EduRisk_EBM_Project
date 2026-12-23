@@ -1,0 +1,141 @@
+/* Tampilan yang tidak dapat diatur lewat tema di .streamlit/config.toml.
+   Ungu dan kuning diambil dari warna logo kampus. */
+
+:root {
+  --ungu: #660066;
+  --kuning: #ffcc00;
+  --teks: #241a26;
+  --redup: #655c68;
+  --garis: #e4dee6;
+}
+
+.stMainBlockContainer {
+  max-width: 1160px;
+  padding: 3.5rem 2rem 2.5rem;
+}
+
+/* Latar halaman sedikit lebih gelap daripada kartu putih di atasnya */
+.stApp { background: #f7f5f8; }
+.stAppHeader { background: transparent; }
+[class*="st-key-kartu_"] { background: #ffffff; }
+
+/* Kepala halaman */
+.kepala {
+  background: var(--ungu);
+  border-radius: 12px;
+  padding: 1.35rem 1.75rem 1.5rem;
+}
+.kepala p { margin: 0; }
+.kepala .nama { color: var(--kuning); font-weight: 600; }
+.kepala h1 {
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0.2rem 0 0.5rem;
+  padding: 0;
+}
+.kepala .keterangan { color: #ecdcec; max-width: 70ch; }
+
+/* Menu */
+.stTabs [role="tab"] p { font-size: 1rem; font-weight: 600; }
+[data-testid="stTabsScrollLeft"], [data-testid="stTabsScrollRight"] { background: #f7f5f8; }
+
+/* Angka ringkasan */
+.angka {
+  background: #ffffff;
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  display: grid;
+  gap: 1rem 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  padding: 1rem;
+}
+.angka p { margin: 0; }
+.angka .besar { font-size: 2rem; font-weight: 700; line-height: 1.3; }
+.angka .catatan { color: var(--redup); font-size: 0.875rem; }
+
+/* Langkah penggunaan */
+ol.langkah.langkah {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.langkah li { margin: 0; padding: 0; }
+.langkah b {
+  align-items: center;
+  background: var(--ungu);
+  border-radius: 50%;
+  color: #ffffff;
+  display: flex;
+  height: 1.75rem;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+  width: 1.75rem;
+}
+
+/* Arti warna grafik */
+.warna {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.75rem;
+  margin: 0;
+}
+.warna i {
+  border-radius: 3px;
+  display: inline-block;
+  height: 0.8rem;
+  margin-right: 0.5rem;
+  width: 0.8rem;
+}
+
+/* Hasil prediksi satu mahasiswa */
+.hasil {
+  background: var(--latar);
+  border: 1px solid var(--tepi);
+  border-radius: 12px;
+  color: var(--tinta);
+  display: grid;
+  gap: 1.25rem 2.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  padding: 1.25rem 1.5rem;
+  scroll-margin-top: 4rem;
+}
+.hasil.tinggi { --latar: #fdf1f1; --tepi: #efc4c4; --tinta: #8f1d1d; }
+.hasil.waspada { --latar: #fff8e3; --tepi: #ecd694; --tinta: #6f4b00; }
+.hasil.aman { --latar: #eef8f1; --tepi: #bcdcc6; --tinta: #1c5c34; }
+.hasil p { margin: 0; }
+.hasil .judul { font-weight: 600; }
+.hasil .besar { font-size: 2rem; font-weight: 700; line-height: 1.25; }
+.hasil .besar span { font-size: 1.1rem; font-weight: 600; }
+
+/* Skala probabilitas dengan batas waspada (40%) dan prediksi Keluar (50%) */
+.skala {
+  display: grid;
+  gap: 2px;
+  grid-template-columns: 40fr 10fr 50fr;
+  margin: 0.6rem 0 0.35rem;
+  position: relative;
+}
+.skala span { height: 0.6rem; }
+.skala span:nth-child(1) { background: #9fcfae; border-radius: 4px 0 0 4px; }
+.skala span:nth-child(2) { background: #f0cf6b; }
+.skala span:nth-child(3) { background: #e9a5a5; border-radius: 0 4px 4px 0; }
+.skala i {
+  background: var(--teks);
+  border: 2px solid #ffffff;
+  border-radius: 4px;
+  height: 1.3rem;
+  position: absolute;
+  top: -0.35rem;
+  transform: translateX(-50%);
+  width: 0.55rem;
+}
+.batas { display: grid; font-size: 0.875rem; grid-template-columns: 40fr 10fr 25fr 25fr; }
+.batas span:last-child { text-align: right; }
+
+/* Catatan di bawah halaman */
+.kaki { color: var(--redup); font-size: 0.875rem; margin: 0; text-align: center; }
