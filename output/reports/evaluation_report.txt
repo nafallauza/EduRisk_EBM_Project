@@ -14,15 +14,15 @@ Accuracy: 0.9022
 weighted avg       0.90      0.90      0.90       726
 
 --- Logistic Regression ---
-Accuracy: 0.9022
+Accuracy: 0.9146
               precision    recall  f1-score   support
 
-      Keluar       0.92      0.82      0.87       284
-       Lulus       0.89      0.96      0.92       442
+      Keluar       0.94      0.84      0.88       284
+       Lulus       0.90      0.96      0.93       442
 
-    accuracy                           0.90       726
-   macro avg       0.91      0.89      0.89       726
-weighted avg       0.90      0.90      0.90       726
+    accuracy                           0.91       726
+   macro avg       0.92      0.90      0.91       726
+weighted avg       0.92      0.91      0.91       726
 
 --- Decision Tree ---
 Accuracy: 0.8581

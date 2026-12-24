@@ -391,6 +391,22 @@ def main():
     ax.legend(loc="lower right", frameon=False)
     save(fig, "4_kurva_roc.png")
 
+    # Tabel: performa pada data latih dan data uji (pemeriksaan overfitting)
+    rows = []
+    for name, m in {"EBM": model, **baselines}.items():
+        scores = []
+        for inputs, actual in ((X_train, y_train), (X_test, y_test)):
+            predicted = m.predict(inputs)
+            scores += [
+                accuracy_score(actual, predicted),
+                f1_score(actual == keluar, predicted == keluar),
+            ]
+        rows.append([name, *scores, scores[1] - scores[3]])
+    pd.DataFrame(rows, columns=[
+        "Model", "Accuracy latih", "F1 latih", "Accuracy uji", "F1 uji",
+        "Penurunan F1",
+    ]).round(4).to_csv(f"{REPORT_DIR}/tabel_data_latih_uji.csv", index=False)
+
     # Gambar: confusion matrix EBM
     y_pred = model.predict(X_test)
     order = [keluar, 1 - keluar]

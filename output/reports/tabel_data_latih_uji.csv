@@ -1,0 +1,5 @@
+Model,Accuracy latih,F1 latih,Accuracy uji,F1 uji,Penurunan F1
+EBM,0.9449,0.9268,0.9022,0.8678,0.059
+Logistic Regression,0.9167,0.8882,0.9146,0.8848,0.0034
+Decision Tree,1.0,1.0,0.8581,0.8164,0.1836
+Random Forest,1.0,1.0,0.9146,0.883,0.117
